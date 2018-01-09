@@ -6,3 +6,20 @@
 * 부품 조회 : http://www.realoem.com/
 * 부품 파는 곳
   - 필립스 통상 : http://www.jsmotors.co.kr/front/php/category.php?cate_no=1200
+
+
+* 타이어 교체시 참고
+```
+타이어
+중고 용인총판 : 031-333-3933
+
+금호는 테스트 타이어 5천개가 유통중 
+2. re003
+3. le 스포츠
+4. v12 evo2
+5. 엔페라su1 - 8만원대
+6. n9000
+--- 한등급 위 
+1. ps3 
+2. s1evo
+```

@@ -2,6 +2,7 @@
 * 처인구에 있는 인모션모터스
 * 수원 권선구에 있는 뉴현대카 
 * 기흥 바른손카샵
+* 킴스게러지 http://blog.naver.com/PostList.nhn?blogId=vhftl
 
 차대 : km18698
 

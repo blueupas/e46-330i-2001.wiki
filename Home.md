@@ -4,7 +4,7 @@
 * 기흥 바른손카샵
 * 킴스게러지 http://blog.naver.com/PostList.nhn?blogId=vhftl
 
-차대 : km18698
+차대 : km18698 https://www.realoem.com/bmw/enUS/select?vin=km18698
 
 * 부품 사이트 
    - https://www.fcpeuro.com/products/bmw-suspension-bushing-kit-rear-e46-e46rearbush-l
